@@ -2,7 +2,7 @@
 
 Album 66 is a global, worship-focused record blending folk, orchestral, world-music, and congregational styles. It alternates intimate creation praise with prophetic songs that confront spiritual darkness and call the church to justice, intercession, and mission. The record aims to center the church’s worship on God’s creative glory and Christ’s victory while encouraging compassionate, truth-based engagement with the world.
 
-## TRACK LIST (Song titles adapted for leaders)
+## TRACK LIST 
 
 1. O Creator (Song of Creation)
 
